@@ -1,0 +1,25 @@
+{
+  "name": "@akshaytejus/trailblaze",
+  "version": "0.1.0",
+  "description": "Trailblaze — a graph-aware, human-emulated E2E regression tool. Installs a project-local Playwright suite you can watch drive your app; derives flows + coverage from your routes (and a graphify graph if present).",
+  "keywords": ["e2e", "playwright", "testing", "regression", "headful", "coverage", "claude-code", "graphify"],
+  "license": "MIT",
+  "author": "Akshay Tejus",
+  "homepage": "https://github.com/akshaytejus/trailblaze#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/akshaytejus/trailblaze.git" },
+  "bugs": { "url": "https://github.com/akshaytejus/trailblaze/issues" },
+  "type": "commonjs",
+  "bin": {
+    "blaze": "bin/blaze.js",
+    "trailblaze": "bin/blaze.js"
+  },
+  "files": ["bin", "lib", "skill", "template", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "postinstall": "node bin/blaze.js _postinstall || true"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.61.1",
+    "playwright": "^1.61.1"
+  }
+}
